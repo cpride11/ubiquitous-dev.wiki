@@ -1,15 +1,14 @@
-1. Create a new issue on GitHub, note the no.
-1. Head down to local: 'git pull'
-1. Create a new branch: 'git checkout -b issNo'
-1. Do 'code' wolf out
-1. Test
-1. 'git salute' : 'git add . ' + 'git commit -m 'working on iss 67' + 'git status' + 'git push'
-    1. On first time, will get prompted to create branch upstream: do it 'git push --set-upstream origin issNo'
-1. When ALL done with the issue: pull request
-   1. If not all done, go back to git pull on next coding day
-1. Pull request = use closing keyword for issue: 'closes #No' ... 'fixes, resolves, ...'
-   1. Code review, merge conflict, merge
-1. Test development
-
+1. create a new issue on GitHub, note the no.
+2. head down to local: git pull
+3. create a new branch: git checkout -b issNo
+4. do code 🐺 out
+5. test
+6. git salute 🫡 : git add .  + git commit -m 'working on iss 67' + git status + git push
+7. on first time, will get prompted to create branch upstream: do it git push --set-upstream origin issNo
+8. when ALL done with the issue: PR
+9. if not all done, go back to git pull on next coding day...
+10. PR = use closing keyword for issue: closes #No ... fixes, resolves, ...
+11. code review, merge conflict, merge
+12. test deployement
 
 
